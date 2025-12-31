@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+   <h2>Dashboard</h2>
+
+<h3>Capture Student Images</h3>
+<form action="/capture" method="post">
+    <input type="text" name="name" placeholder="Student Name" required>
+    <input type="text" name="roll" placeholder="Roll Number" required>
+    <button type="submit">Capture Images</button>
+</form>
+
+<hr>
+
+<h3>Train Model</h3>
+<a href="/train"><button>Train Model</button></a>
+
+<hr>
+
+<h3>Mark Attendance</h3>
+<a href="/mark"><button>Mark Attendance</button></a> 
+</body>
+</html>
